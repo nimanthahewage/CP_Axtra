@@ -1,0 +1,58 @@
+{
+  "ai_gateway": {
+    "inference_table_config": {
+      "catalog_name":"dev",
+      "enabled":true,
+      "schema_name":"t4_aa_items_mapping",
+      "table_name_prefix":"llama_inference_table"
+    },
+    "rate_limits": [
+      {
+        "calls":60,
+        "key":"endpoint",
+        "renewal_period":"minute"
+      },
+      {
+        "calls":15,
+        "key":"user",
+        "renewal_period":"minute"
+      },
+      {
+        "key":"endpoint",
+        "renewal_period":"minute"
+      },
+      {
+        "key":"user",
+        "renewal_period":"minute"
+      }
+    ],
+    "usage_tracking_config": {
+      "enabled":true
+    }
+  },
+  "config": {
+    "config_version":1,
+    "served_entities": [
+      {
+        "foundation_model": {
+          "description":"Llama 3.3 is a state-of-the-art 70B parameter dense language model trained and released by Meta, distributed by AzureML via the AzureML Model Catalog. The model supports a context length of 128K tokens. The model is optimized for multilingual dialogue use cases and aligned with human preferences for helpfulness and safety. It is not intended for use in languages other than English. Meta Llama 3.3 is licensed under the Meta Llama 3.3 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved. Customers are responsible for ensuring compliance with applicable model licenses.",
+          "display_name":"Meta Llama 3.3 70B Instruct",
+          "docs":"https://learn.microsoft.com/en-us/azure/databricks/machine-learning/foundation-models/supported-models#Some(meta-llama-33-70b-instruct)",
+          "name":"system.ai.llama_v3_3_70b_instruct"
+        },
+        "name":"databricks-meta-llama-3-3-70b-instruct"
+      }
+    ]
+  },
+  "creation_timestamp":1699610000000,
+  "description":"",
+  "last_updated_timestamp":1699610000000,
+  "name":"databricks-meta-llama-3-3-70b-instruct",
+  "permission_level":"CAN_QUERY",
+  "route_optimized":false,
+  "state": {
+    "config_update":"NOT_UPDATING",
+    "ready":"READY"
+  },
+  "task":"llm/v1/chat"
+}

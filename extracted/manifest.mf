@@ -1,0 +1,6 @@
+{
+  "version": "Manifest",
+  "guid": "918647c8-5460-4c3f-be8f-95e2bfa5c2d1",
+  "origId": -1,
+  "name": "manifest.mf"
+}
